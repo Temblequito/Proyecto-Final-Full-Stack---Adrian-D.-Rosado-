@@ -4,7 +4,6 @@
 - Proyecto elegido: Reservas de salas
 - Curso: COMP 2053, Fullstack Development
 - Video con demostración: [enlace]
-- Presentación: [ruta o enlace a `presentacion/resumen.pptx`]
 
 ## Autoría y créditos
 
